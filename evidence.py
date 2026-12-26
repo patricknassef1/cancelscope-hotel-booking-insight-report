@@ -325,6 +325,15 @@ def write_report(s):
             f"{summary['lower']:.2f} to {summary['upper']:.2f} | {summary['outside']:,} |"
         )
     univariate_table = "\n".join(rows)
+    gallery = "\n\n".join(
+        f"![{name.replace('_', ' ')}](figures/{name}.png)"
+        for name in [
+            "lead_time_multi_bins", "adr_multi_bins", "count_hotel",
+            "count_deposit_type", "count_market_segment", "cancel_rate_by_hotel",
+            "cancel_rate_by_month", "cancel_rate_by_band_and_deposit",
+            "cancel_rate_by_segment", "confounder_adr_by_hotel", "lead_time_hist_box",
+        ]
+    )
     report = f"""# CancelScope Hotel Booking Insight Report
 
 ## Summary
@@ -462,6 +471,10 @@ medians describe the middle booking, not the average.
 3. `python evidence.py` regenerates every number, all PNG figures, the interactive HTML chart,
    `figures/findings_log.csv` and this report. The bootstrap and permutation tests use seed 42, so the
    intervals are identical on every run.
+
+## Figure gallery
+
+{gallery}
 """
     Path("EDA_REPORT.md").write_text(report, encoding="utf-8")
 

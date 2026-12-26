@@ -136,3 +136,27 @@ medians describe the middle booking, not the average.
 3. `python evidence.py` regenerates every number, all PNG figures, the interactive HTML chart,
    `figures/findings_log.csv` and this report. The bootstrap and permutation tests use seed 42, so the
    intervals are identical on every run.
+
+## Figure gallery
+
+![lead time multi bins](figures/lead_time_multi_bins.png)
+
+![adr multi bins](figures/adr_multi_bins.png)
+
+![count hotel](figures/count_hotel.png)
+
+![count deposit type](figures/count_deposit_type.png)
+
+![count market segment](figures/count_market_segment.png)
+
+![cancel rate by hotel](figures/cancel_rate_by_hotel.png)
+
+![cancel rate by month](figures/cancel_rate_by_month.png)
+
+![cancel rate by band and deposit](figures/cancel_rate_by_band_and_deposit.png)
+
+![cancel rate by segment](figures/cancel_rate_by_segment.png)
+
+![confounder adr by hotel](figures/confounder_adr_by_hotel.png)
+
+![lead time hist box](figures/lead_time_hist_box.png)
