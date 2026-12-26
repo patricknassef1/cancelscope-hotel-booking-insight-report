@@ -1,0 +1,6 @@
+suggestion,verdict,evidence
+Cancellation rate is higher for bookings with children,Not supported,children is mostly missing/0; rate with children 32.21% (n = 4915) vs without 24.27%: the observed rate is not higher for bookings with children
+Non-refundable deposits have the highest cancellation rate,Exploratory,"deposit_type Non Refund 93.01% (n = 701); kept as H2, small group flagged"
+Cancellation rate rises with lead time,Exploratory,band 366+ 41.84% vs 0-7 days 8.59%
+ADR drives cancellation,Rejected,ADR and cancellation are associated within both hotels as well as overall; this observational comparison cannot establish that ADR causes cancellation
+Country of origin predicts cancellation,Rejected,"country has 488 missing values and hundreds of levels; groups are below the 100-booking threshold, so no comparison is safe"
